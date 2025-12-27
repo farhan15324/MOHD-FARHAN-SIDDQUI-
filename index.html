@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohd Farhan Siddqui | Frontend Developer</title>
+
+    <!-- Meta Description for SEO -->
+    <meta name="description"
+        content="Portfolio of Mohd Farhan Siddqui, a Frontend Developer and UI Engineer specializing in clean, fast, and high-conversion websites.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Canvas for Background Animation -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MFS<span class="accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="btn-primary">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in">Mohd Farhan Siddqui</h1>
+            <div class="role-wrapper fade-in delay-1">
+                <span class="role-text">Frontend Developer</span>
+            </div>
+            <p class="hero-pitch fade-in delay-2">I build clean, fast, conversion-focused websites.</p>
+            <div class="cta-group fade-in delay-3">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">Passionate UI Engineer creating digital experiences that bridge the gap between
+                        design and technology.</p>
+                    <ul class="about-highlights">
+                        <li><i class="fa-solid fa-code accent"></i> React, Next.js, TypeScript Expert</li>
+                        <li><i class="fa-solid fa-wand-magic-sparkles accent"></i> Pixel-Perfect UI Implementation</li>
+                        <li><i class="fa-solid fa-rocket accent"></i> Performance & SEO Optimized</li>
+                    </ul>
+                </div>
+                <!-- Optional: Add an image/avatar here later if user provides one -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Selected Work</h2>
+            <div class="projects-grid">
+                <!-- Project Cards will be injected here via JS or hardcoded temporarily -->
+                <!-- Example Card Structure -->
+                <!-- 
+                <div class="project-card" data-project-id="1">
+                    <div class="card-image">...</div>
+                    <div class="card-info">...</div>
+                </div> 
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal Overlay -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="skills-marquee">
+                <!-- Marquee content -->
+                <div class="marquee-content">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>Tailwind</span>
+                    <span>TypeScript</span>
+                    <span>Framer Motion</span>
+                    <span>Git</span>
+                    <span>Figma</span>
+                </div>
+                <!-- Duplicate for seamless scroll -->
+                <div class="marquee-content" aria-hidden="true">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>Tailwind</span>
+                    <span>TypeScript</span>
+                    <span>Framer Motion</span>
+                    <span>Git</span>
+                    <span>Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-laptop-code service-icon"></i>
+                    <h3>Portfolio Websites</h3>
+                    <p>Showcase your work with a premium, high-converting personal site.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-layer-group service-icon"></i>
+                    <h3>Landing Pages</h3>
+                    <p>Optimized for sales and sign-ups. Fast, responsive, and persuasive.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-paintbrush service-icon"></i>
+                    <h3>UI Redesign</h3>
+                    <p>Modernize your existing app with a fresh, clean, and accessible design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <h2 class="section-title">Let's Talk</h2>
+                <p class="contact-subtitle">Let’s build something clean and powerful.</p>
+
+                <div class="contact-actions" style="margin-top: 40px;">
+                    <a href="https://wa.me/919344971806" target="_blank" class="btn btn-primary btn-block"
+                        style="max-width: 300px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                        <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/mohdfarhansiddquis" target="_blank" aria-label="LinkedIn"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://instagram.com/fa.rhan7111" target="_blank" aria-label="Instagram"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="mailto:bemohdfarhansiddquis@gmail.com" aria-label="Email"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2025 Mohd Farhan Siddqui. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
